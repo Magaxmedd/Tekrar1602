@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box ;
+}
+#Cards{
+    justify-content: center;
+    display: flex;
+    gap: 20px;               
+    flex-wrap: wrap;        
+    justify-content: center;
+}
+#Cards .card{
+  background: #22C1C3;
+background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+   width: 350px;
+   height: 900px;
+ border-radius: 3px;
+ 
+}
+#Cards .card .card-headder .headder-pic img {
+    width:350px;
+    height: 500px;
+}
+#Cards .card .card-headder .headder-word h1{
+    color:white;
+}
+#Cards .card .card-headder .headder-word h1 a{
+    text-decoration: none;
+}
